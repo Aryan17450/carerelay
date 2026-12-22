@@ -11,7 +11,7 @@
   },
   "backend": {
     "auth": {
-      "appName": "carerelay",
+      "appName": "CareRelay",
       "emailAndPassword": {
         "enabled": true
       }
